@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Workflow Automation System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <h2>🚀 Lead Workflow</h2>
+    <form action="/run" method="post">
+        <input name="name" placeholder="Enter Name" required>
+        <input name="phone" placeholder="Enter Phone (+country code)" required>
+        <input name="email" placeholder="Enter Email" required> <!-- NEW -->
+        <select name="interest" required>
+            <option value="">Select Interest</option>
+            <option value="high">High</option>
+            <option value="low">Low</option>
+        </select>
+        <button type="submit">Run Workflow</button>
+    </form>
+</div>
+</body>
+</html>
